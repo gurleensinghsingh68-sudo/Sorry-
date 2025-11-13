@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="माफ़ी संदेश — रिशिता के लिए">
+  <title>माफ़ी — रिशिता</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body{
+      font-family: "Noto Sans Devanagari", "Segoe UI", Tahoma, system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:20px;
+    }
+
+    main.container{
+      max-width:600px;
+      background:#fff;
+      border-radius:20px;
+      padding: clamp(24px, 6vw, 60px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.28);
+      text-align:center;
+      animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn{
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .heart{
+      font-size: 80px;
+      margin-bottom: 30px;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat{
+      0% { transform: scale(1); }
+      10% { transform: scale(1.1); }
+      20% { transform: scale(1); }
+      30% { transform: scale(1.1); }
+      40% { transform: scale(1); }
+      100% { transform: scale(1); }
+    }
+
+    h1{
+      color:#764ba2;
+      font-size:2.5em;
+      margin-bottom:24px;
+      font-weight:700;
+    }
+
+    p.message{
+      color:#333;
+      font-size:1.25rem;
+      line-height:1.9;
+      margin-bottom:12px;
+    }
+
+    .flowers{
+      font-size:50px;
+      margin-top:28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <div class="heart" role="img" aria-label="दिल">💝</div>
+    <h1 lang="en">Sorry Rishita</h1>
+    <p class="message" lang="hi">रिशिता, माफ़ कर दीजिये जी…</p>
+    <p class="message" lang="hi">आज के बाद ऐसा नहीं करूँगा।</p>
+    <p class="message" lang="en">Really sorry ji</p>
+    <div class="flowers" aria-hidden="true">🌹</div>
+  </main>
+</body>
+</html>
